@@ -1,3 +1,12 @@
+### 05/02/21 Player movement
+[Imgur Link](https://i.imgur.com/zbuVoVQ.gif)
+
+### 04/30/21 Real-time lighting of multiple lights (without shadows)
+[Imgur Link](https://i.imgur.com/QHfRJsq.gif)
+
+### 04/16/21 Level saving/loading
+//TODO(delle) add image
+
 ### 04/10/21 Undo/Redo system
 ![](https://i.imgur.com/W8ZqnsJ.gif)
 
@@ -19,6 +28,8 @@
 
 ### 02/08/21 Dear ImGui through Vulkan and GLFW
 ![](https://i.imgur.com/KCZYTOu.png)
+
+### 02/04/21 Rebase project off of olcPixelGameEngine
 
 ### 01/24/21 Camera yaw and pitch
 ![](https://i.imgur.com/jOOctrk.gif)
