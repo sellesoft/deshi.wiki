@@ -49,32 +49,32 @@
 ![](https://i.imgur.com/pfa8slH.gif)
 ![](https://i.imgur.com/3MxaAmE.gif)
 
-### 12/13/20 Animated texture mapping and rough real-time lighting
+### 12/13/20 Animated texture mapping and rough real-time lighting (software rendering)
 ![](https://i.imgur.com/D8OP4Cv.gif)
 [Imgur Link](https://i.imgur.com/L1C01qx.gif)
 
 ### 12/11/20 GUI and buttons
 ![](https://i.imgur.com/Ei4t0HS.gif)
 
-### 12/10/20 Hard-coded vertex shader (not using shader code or rendering API)
+### 12/10/20 Hard-coded vertex shader (not using shader code or rendering API) (software rendering)
 ![](https://i.imgur.com/XT9V0wN.gif)
 
-### 11/27/20 Texture mapping
+### 11/27/20 Texture mapping (software rendering)
 [Imgur Link](https://i.imgur.com/u15TpUy.gif)
 
-### 11/19/20 Different colors per face and triangle clipping
+### 11/19/20 Different colors per face and triangle clipping (software rendering)
 ![](https://i.imgur.com/TamU8qg.png)
 ![](https://i.imgur.com/w375aln.gif)
 ![](https://i.imgur.com/Ma5CggE.gif)
 
-### 11/15/20 Colored shading of 24k tris
+### 11/15/20 Colored shading of 24k tris (software rendering)
 [Imgur Link](https://i.imgur.com/45UpBeQ.gif)
 
-### 11/12/20 Shading and imported objects
+### 11/12/20 Shading and imported objects (software rendering)
 ![](https://i.imgur.com/ViahPC7.gif)
 ![](https://i.imgur.com/p1EItWf.gif)
 
-### 11/10/20 Triangle drawing, object spawning and rotation, and backface culling
+### 11/10/20 Triangle drawing, object spawning and rotation, and backface culling (software rendering)
 ![](https://i.imgur.com/cXTENus.gif)
 ![](https://i.imgur.com/DA2BUk4.gif)
 ![](https://i.imgur.com/RtT7Yeb.gif)
